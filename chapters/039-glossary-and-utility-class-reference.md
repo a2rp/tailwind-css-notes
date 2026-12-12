@@ -100,4 +100,4 @@ Explain this class list in plain language:
 - [Tailwind CSS documentation](https://tailwindcss.com/docs)
 - [Functions and directives](https://tailwindcss.com/docs/functions-and-directives)
 - [Detecting classes in source files](https://tailwindcss.com/docs/detecting-classes-in-source-files)
-- [Utility index](https://tailwindcss.com/docs/utility-first)
+- [Styling with utility classes](https://tailwindcss.com/docs/styling-with-utility-classes)
