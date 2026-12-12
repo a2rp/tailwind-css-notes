@@ -4,7 +4,7 @@ A practical beginner's guide to styling web pages with Tailwind CSS. It starts w
 
 Tailwind CSS lets you compose styles from utility classes directly in your markup. For example, `p-4` adds padding, `text-lg` changes text size, and `font-semibold` makes text heavier. Tailwind scans your source files and generates the CSS used by those classes.
 
-> **Course progress:** 27 of 40 chapters complete. These notes target Tailwind CSS v4 and point out important v3 differences. Confirm compatibility and installation instructions against the official docs for your project.
+> **Course progress:** 28 of 40 chapters complete. These notes target Tailwind CSS v4 and point out important v3 differences. Confirm compatibility and installation instructions against the official docs for your project.
 
 ## How to use this course
 
@@ -45,7 +45,7 @@ Tailwind CSS lets you compose styles from utility classes directly in your marku
 | 025 | [Preflight, base styles, and resets](chapters/025-preflight-base-styles-and-resets.md) | Complete |
 | 026 | [Custom utilities, variants, and plugin compatibility](chapters/026-custom-utilities-variants-and-plugin-compatibility.md) | Complete |
 | 027 | [React and Vite project workflow](chapters/027-react-and-vite-project-workflow.md) | Complete |
-| 028 | [Vue, Svelte, Astro, and other framework workflows](chapters/028-vue-svelte-astro-and-other-framework-workflows.md) | Planned |
+| 028 | [Vue, Svelte, Astro, and other framework workflows](chapters/028-vue-svelte-astro-and-other-framework-workflows.md) | Complete |
 | 029 | [Component patterns and class organization](chapters/029-component-patterns-and-class-organization.md) | Planned |
 | 030 | [Building a theme and design system](chapters/030-building-a-theme-and-design-system.md) | Planned |
 | 031 | [Accessibility and inclusive interface patterns](chapters/031-accessibility-and-inclusive-interface-patterns.md) | Planned |
