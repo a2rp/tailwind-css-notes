@@ -4,7 +4,7 @@ A practical beginner's guide to styling web pages with Tailwind CSS. It starts w
 
 Tailwind CSS lets you compose styles from utility classes directly in your markup. For example, `p-4` adds padding, `text-lg` changes text size, and `font-semibold` makes text heavier. Tailwind scans your source files and generates the CSS used by those classes.
 
-> **Course progress:** 30 of 40 chapters complete. These notes target Tailwind CSS v4 and point out important v3 differences. Confirm compatibility and installation instructions against the official docs for your project.
+> **Course progress:** 31 of 40 chapters complete. These notes target Tailwind CSS v4 and point out important v3 differences. Confirm compatibility and installation instructions against the official docs for your project.
 
 ## How to use this course
 
@@ -48,7 +48,7 @@ Tailwind CSS lets you compose styles from utility classes directly in your marku
 | 028 | [Vue, Svelte, Astro, and other framework workflows](chapters/028-vue-svelte-astro-and-other-framework-workflows.md) | Complete |
 | 029 | [Component patterns and class organization](chapters/029-component-patterns-and-class-organization.md) | Complete |
 | 030 | [Building a theme and design system](chapters/030-building-a-theme-and-design-system.md) | Complete |
-| 031 | [Accessibility and inclusive interface patterns](chapters/031-accessibility-and-inclusive-interface-patterns.md) | Planned |
+| 031 | [Accessibility and inclusive interface patterns](chapters/031-accessibility-and-inclusive-interface-patterns.md) | Complete |
 | 032 | [Debugging styles and common mistakes](chapters/032-debugging-styles-and-common-mistakes.md) | Planned |
 | 033 | [Production builds, performance, and CSS output](chapters/033-production-builds-performance-and-css-output.md) | Planned |
 | 034 | [Browser support and compatibility decisions](chapters/034-browser-support-and-compatibility-decisions.md) | Planned |
