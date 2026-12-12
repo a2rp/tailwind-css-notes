@@ -4,7 +4,7 @@ A practical beginner's guide to styling web pages with Tailwind CSS. It starts w
 
 Tailwind CSS lets you compose styles from utility classes directly in your markup. For example, `p-4` adds padding, `text-lg` changes text size, and `font-semibold` makes text heavier. Tailwind scans your source files and generates the CSS used by those classes.
 
-> **Course progress:** 13 of 40 chapters complete. These notes target Tailwind CSS v4 and point out important v3 differences. Confirm compatibility and installation instructions against the official docs for your project.
+> **Course progress:** 14 of 40 chapters complete. These notes target Tailwind CSS v4 and point out important v3 differences. Confirm compatibility and installation instructions against the official docs for your project.
 
 ## How to use this course
 
@@ -31,7 +31,7 @@ Tailwind CSS lets you compose styles from utility classes directly in your marku
 | 011 | [Dark mode and custom variants](chapters/011-dark-mode-and-custom-variants.md) | Complete |
 | 012 | [Theme variables and design tokens](chapters/012-theme-variables-and-design-tokens.md) | Complete |
 | 013 | [Colors, opacity, and color schemes](chapters/013-colors-opacity-and-color-schemes.md) | Complete |
-| 014 | [Layout, display, position, and overflow](chapters/014-layout-display-position-and-overflow.md) | Planned |
+| 014 | [Layout, display, position, and overflow](chapters/014-layout-display-position-and-overflow.md) | Complete |
 | 015 | [Flexbox, alignment, and order](chapters/015-flexbox-alignment-and-order.md) | Planned |
 | 016 | [CSS Grid, columns, rows, and gaps](chapters/016-css-grid-columns-rows-and-gaps.md) | Planned |
 | 017 | [Spacing, sizing, and container layouts](chapters/017-spacing-sizing-and-container-layouts.md) | Planned |
