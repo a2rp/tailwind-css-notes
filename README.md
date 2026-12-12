@@ -4,7 +4,7 @@ A practical beginner's guide to styling web pages with Tailwind CSS. It starts w
 
 Tailwind CSS lets you compose styles from utility classes directly in your markup. For example, `p-4` adds padding, `text-lg` changes text size, and `font-semibold` makes text heavier. Tailwind scans your source files and generates the CSS used by those classes.
 
-> **Course progress:** 23 of 40 chapters complete. These notes target Tailwind CSS v4 and point out important v3 differences. Confirm compatibility and installation instructions against the official docs for your project.
+> **Course progress:** 24 of 40 chapters complete. These notes target Tailwind CSS v4 and point out important v3 differences. Confirm compatibility and installation instructions against the official docs for your project.
 
 ## How to use this course
 
@@ -41,7 +41,7 @@ Tailwind CSS lets you compose styles from utility classes directly in your marku
 | 021 | [Interactivity, scroll, and pointer behavior](chapters/021-interactivity-scroll-and-pointer-behavior.md) | Complete |
 | 022 | [Tables, SVG, and specialized utilities](chapters/022-tables-svg-and-specialized-utilities.md) | Complete |
 | 023 | [Custom CSS, utilities, and component styles](chapters/023-custom-css-utilities-and-component-styles.md) | Complete |
-| 024 | [Tailwind functions and CSS directives](chapters/024-tailwind-functions-and-css-directives.md) | Planned |
+| 024 | [Tailwind functions and CSS directives](chapters/024-tailwind-functions-and-css-directives.md) | Complete |
 | 025 | [Preflight, base styles, and resets](chapters/025-preflight-base-styles-and-resets.md) | Planned |
 | 026 | [Custom utilities, variants, and plugin compatibility](chapters/026-custom-utilities-variants-and-plugin-compatibility.md) | Planned |
 | 027 | [React and Vite project workflow](chapters/027-react-and-vite-project-workflow.md) | Planned |
