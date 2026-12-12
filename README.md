@@ -4,7 +4,7 @@ A practical beginner's guide to styling web pages with Tailwind CSS. It starts w
 
 Tailwind CSS lets you compose styles from utility classes directly in your markup. For example, `p-4` adds padding, `text-lg` changes text size, and `font-semibold` makes text heavier. Tailwind scans your source files and generates the CSS used by those classes.
 
-> **Course progress:** 9 of 40 chapters complete. These notes target Tailwind CSS v4 and point out important v3 differences. Confirm compatibility and installation instructions against the official docs for your project.
+> **Course progress:** 10 of 40 chapters complete. These notes target Tailwind CSS v4 and point out important v3 differences. Confirm compatibility and installation instructions against the official docs for your project.
 
 ## How to use this course
 
@@ -27,7 +27,7 @@ Tailwind CSS lets you compose styles from utility classes directly in your marku
 | 007 | [Source detection and dynamic class names](chapters/007-source-detection-and-dynamic-class-names.md) | Complete |
 | 008 | [Utility classes, arbitrary values, and variants](chapters/008-utility-classes-arbitrary-values-and-variants.md) | Complete |
 | 009 | [Responsive design and breakpoints](chapters/009-responsive-design-and-breakpoints.md) | Complete |
-| 010 | [Hover, focus, and interaction states](chapters/010-hover-focus-and-interaction-states.md) | Planned |
+| 010 | [Hover, focus, and interaction states](chapters/010-hover-focus-and-interaction-states.md) | Complete |
 | 011 | [Dark mode and custom variants](chapters/011-dark-mode-and-custom-variants.md) | Planned |
 | 012 | [Theme variables and design tokens](chapters/012-theme-variables-and-design-tokens.md) | Planned |
 | 013 | [Colors, opacity, and color schemes](chapters/013-colors-opacity-and-color-schemes.md) | Planned |
