@@ -62,7 +62,7 @@ Tailwind CSS lets you compose styles from utility classes directly in your marku
 ## Official references
 
 - [Tailwind CSS documentation](https://tailwindcss.com/docs)
-- [Installation guides](https://tailwindcss.com/docs/installation)
+- [Installation guides](https://tailwindcss.com/docs/installation)`r`n- [Tailwind CLI installation](https://tailwindcss.com/docs/installation/tailwind-cli)
 - [Upgrade guide](https://tailwindcss.com/docs/upgrade-guide)
 - [Tailwind CSS browser compatibility](https://tailwindcss.com/docs/compatibility)
 

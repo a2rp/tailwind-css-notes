@@ -127,7 +127,7 @@ You have a static HTML folder with no existing build tool, and you want a local 
 ## References
 
 - [Install with PostCSS](https://tailwindcss.com/docs/installation/using-postcss)
-- [Install with the Tailwind CLI](https://tailwindcss.com/docs/installation/using-cli)
+- [Install with the Tailwind CLI](https://tailwindcss.com/docs/installation/tailwind-cli)
 - [Framework guides](https://tailwindcss.com/docs/installation/framework-guides)
 - [Play CDN](https://tailwindcss.com/docs/installation/play-cdn)
 - [Upgrade guide](https://tailwindcss.com/docs/upgrade-guide)
