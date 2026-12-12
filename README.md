@@ -4,7 +4,7 @@ A practical beginner's guide to styling web pages with Tailwind CSS. It starts w
 
 Tailwind CSS lets you compose styles from utility classes directly in your markup. For example, `p-4` adds padding, `text-lg` changes text size, and `font-semibold` makes text heavier. Tailwind scans your source files and generates the CSS used by those classes.
 
-> **Course progress:** 36 of 40 chapters complete. These notes target Tailwind CSS v4 and point out important v3 differences. Confirm compatibility and installation instructions against the official docs for your project.
+> **Course progress:** 37 of 40 chapters complete. These notes target Tailwind CSS v4 and point out important v3 differences. Confirm compatibility and installation instructions against the official docs for your project.
 
 ## How to use this course
 
@@ -54,7 +54,7 @@ Tailwind CSS lets you compose styles from utility classes directly in your marku
 | 034 | [Browser support and compatibility decisions](chapters/034-browser-support-and-compatibility-decisions.md) | Complete |
 | 035 | [Migrating from Tailwind v3 to v4](chapters/035-migrating-from-tailwind-v3-to-v4.md) | Complete |
 | 036 | [Capstone: responsive dashboard](chapters/036-capstone-responsive-dashboard.md) | Complete |
-| 037 | [Capstone: accessible marketing site with dark mode](chapters/037-capstone-accessible-marketing-site-with-dark-mode.md) | Planned |
+| 037 | [Capstone: accessible marketing site with dark mode](chapters/037-capstone-accessible-marketing-site-with-dark-mode.md) | Complete |
 | 038 | [Testing, review, and maintaining Tailwind projects](chapters/038-testing-review-and-maintaining-tailwind-projects.md) | Planned |
 | 039 | [Glossary and utility-class reference](chapters/039-glossary-and-utility-class-reference.md) | Planned |
 | 040 | [Final review and practice challenges](chapters/040-final-review-and-practice-challenges.md) | Planned |
