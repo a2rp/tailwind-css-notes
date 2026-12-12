@@ -4,7 +4,7 @@ A practical beginner's guide to styling web pages with Tailwind CSS. It starts w
 
 Tailwind CSS lets you compose styles from utility classes directly in your markup. For example, `p-4` adds padding, `text-lg` changes text size, and `font-semibold` makes text heavier. Tailwind scans your source files and generates the CSS used by those classes.
 
-> **Course progress:** 18 of 40 chapters complete. These notes target Tailwind CSS v4 and point out important v3 differences. Confirm compatibility and installation instructions against the official docs for your project.
+> **Course progress:** 19 of 40 chapters complete. These notes target Tailwind CSS v4 and point out important v3 differences. Confirm compatibility and installation instructions against the official docs for your project.
 
 ## How to use this course
 
@@ -36,7 +36,7 @@ Tailwind CSS lets you compose styles from utility classes directly in your marku
 | 016 | [CSS Grid, columns, rows, and gaps](chapters/016-css-grid-columns-rows-and-gaps.md) | Complete |
 | 017 | [Spacing, sizing, and container layouts](chapters/017-spacing-sizing-and-container-layouts.md) | Complete |
 | 018 | [Typography, fonts, and readable content](chapters/018-typography-fonts-and-readable-content.md) | Complete |
-| 019 | [Backgrounds, borders, outlines, and shadows](chapters/019-backgrounds-borders-outlines-and-shadows.md) | Planned |
+| 019 | [Backgrounds, borders, outlines, and shadows](chapters/019-backgrounds-borders-outlines-and-shadows.md) | Complete |
 | 020 | [Transforms, transitions, and animation](chapters/020-transforms-transitions-and-animation.md) | Planned |
 | 021 | [Interactivity, scroll, and pointer behavior](chapters/021-interactivity-scroll-and-pointer-behavior.md) | Planned |
 | 022 | [Tables, SVG, and specialized utilities](chapters/022-tables-svg-and-specialized-utilities.md) | Planned |
